@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "games": [
+    {
+      "id": "crymachina-ru",
+      "title": "CRYMACHINA",
+      "version": "1.0.1",
+      "status": "released",
+      "stage": "Выпущен",
+      "release_date": "2026-12-29",
+      "game_tested": null,
+      "release_url": "https://github.com/hexelune/crymachina-ru/releases/tag/v1.0.1"
+    },
+    {
+      "id": "little-witch-in-the-woods-ru",
+      "title": "Little Witch in the Woods",
+      "version": "1.0.7",
+      "status": "released",
+      "stage": "Выпущен",
+      "release_date": "2026-12-29",
+      "game_tested": null,
+      "release_url": "https://github.com/hexelune/little-witch-in-the-woods-ru/releases/tag/v1.0.7"
+    },
+    {
+      "id": "opus-prism-peak-ru",
+      "title": "OPUS: Prism Peak",
+      "version": "1.0.3",
+      "status": "released",
+      "stage": "Выпущен",
+      "release_date": "2026-12-26",
+      "game_tested": null,
+      "release_url": "https://github.com/hexelune/opus-prism-peak-ru/releases/tag/v1.0.3"
+    },
+    {
+      "id": "rain98-demo-ru",
+      "title": "Rain98 Demo",
+      "version": "1.0.6",
+      "status": "released",
+      "stage": "Выпущен",
+      "release_date": "2026-11-19",
+      "game_tested": null,
+      "release_url": "https://github.com/hexelune/rain98-demo-ru/releases/tag/v1.0.6"
+    },
+    {
+      "id": "touhou-danmaku-kagura-phantasia-lost-ru",
+      "title": "Touhou Danmaku Kagura Phantasia Lost",
+      "version": "1.1.1",
+      "status": "released",
+      "stage": "Выпущен",
+      "release_date": "2026-11-07",
+      "game_tested": null,
+      "release_url": "https://github.com/hexelune/touhou-danmaku-kagura-phantasia-lost-ru/releases/tag/v1.1.1"
+    },
+    {
+      "id": "granblue-fantasy",
+      "title": "Granblue Fantasy: Relink + Endless Ragnarok",
+      "version": "0.1-dev",
+      "status": "proofreading",
+      "stage": "Литературная вычитка",
+      "release_date": null,
+      "game_tested": false,
+      "total": 54927,
+      "translated": 1388,
+      "proofread": 1388,
+      "readback": 1388
+    }
+  ]
+}
