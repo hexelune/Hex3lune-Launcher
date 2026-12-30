@@ -5,9 +5,9 @@
   "status": "proofreading",
   "stage": "Литературная вычитка",
   "release_date": null,
-  "game_tested": false,
+  "game_tested": null,
   "total": 54927,
-  "translated": 1388,
-  "proofread": 1388,
-  "readback": 1388
+  "translated": 1503,
+  "proofread": 1503,
+  "readback": 1503
 }
