@@ -24,6 +24,9 @@
 | [OPUS: Prism Peak](https://github.com/hexelune/opus-prism-peak-ru) | ✓ | ✓ | — |
 | [Rain98 Demo](https://github.com/hexelune/rain98-demo-ru) | ✓ | ✓ | — |
 | [Touhou Danmaku Kagura Phantasia Lost](https://github.com/hexelune/touhou-danmaku-kagura-phantasia-lost-ru) | — | — | ✓ |
+| [Z.A.T.O.](https://github.com/hexelune/zato-ru/releases/tag/v1.0.0-rc1) | ✓ | ✓ | — |
+
+В Windows перевод Z.A.T.O. устанавливается из карточки игры с версии «Ателье» 1.1.14. На Steam Deck скачайте [отдельный установщик Z.A.T.O.](https://github.com/hexelune/zato-ru/releases/download/v1.0.0-rc1/ZATO-1.0.0-rc1-Deck.zip). В сборке лаунчера 1.0.1 для Deck этой карточки нет.
 
 Для **Nintendo Switch** скачайте архив и следуйте инструкции конкретной игры. Сам лаунчер на консоль устанавливать не нужно.
 
