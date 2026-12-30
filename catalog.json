@@ -67,15 +67,15 @@
     {
       "id": "zato-ru",
       "title": "Z.A.T.O. — I Love the World and Everything In It",
-      "version": "0.1-dev",
-      "status": "proofreading",
-      "stage": "Литературная вычитка",
+      "version": "1.0.0-rc1",
+      "status": "testing",
+      "stage": "Тестирование",
       "release_date": null,
       "game_tested": null,
       "total": 12430,
-      "translated": 10489,
-      "proofread": 10465,
-      "readback": 10465
+      "translated": 12430,
+      "proofread": 12430,
+      "readback": 12430
     }
   ]
 }
