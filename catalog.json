@@ -60,9 +60,9 @@
       "release_date": null,
       "game_tested": null,
       "total": 54927,
-      "translated": 2289,
-      "proofread": 2289,
-      "readback": 2289
+      "translated": 2744,
+      "proofread": 2744,
+      "readback": 2744
     },
     {
       "id": "zato-ru",
@@ -73,9 +73,9 @@
       "release_date": null,
       "game_tested": null,
       "total": 12430,
-      "translated": 7758,
-      "proofread": 7739,
-      "readback": 0
+      "translated": 8792,
+      "proofread": 8768,
+      "readback": 8768
     }
   ]
 }
