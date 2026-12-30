@@ -2,7 +2,7 @@
 
 Единый лаунчер русификаторов для **Windows и Steam Deck**. Выберите игру в библиотеке, посмотрите, что переведено, и установите русификатор или сохраните ZIP отдельно. Лаунчер загружает файлы из репозитория каждой игры.
 
-**[⬇ Скачать последнюю версию](https://github.com/hexelune/Hex3lune-Launcher/releases/latest)**　·　[Как запустить](#как-запустить)　·　[Скриншоты](#скриншоты)　·　[Блог на ДТФ](https://dtf.ru/hex3lune)
+**[⬇ Windows](https://github.com/hexelune/Hex3lune-Launcher/releases/latest)**　·　[Steam Deck](https://github.com/hexelune/Hex3lune-Launcher/releases/tag/v1.0.1)　·　[Как запустить](#как-запустить)　·　[Скриншоты](#скриншоты)　·　[Блог на ДТФ](https://dtf.ru/hex3lune)
 
 ![Библиотека Windows с баннером Little Witch in the Woods и карточками пяти переводов](screenshots/windows.png)
 
@@ -29,21 +29,31 @@
 
 ## Как запустить
 
-1. Откройте [последний выпуск](https://github.com/hexelune/Hex3lune-Launcher/releases/latest). В разделе **Assets** выберите ZIP для своей системы.
+1. Откройте выпуск для [Windows](https://github.com/hexelune/Hex3lune-Launcher/releases/latest) или [Steam Deck](https://github.com/hexelune/Hex3lune-Launcher/releases/tag/v1.0.1). В разделе **Assets** выберите ZIP для своей системы.
 2. Распакуйте архив целиком в отдельную папку, куда у вас есть право записи.
 3. Откройте папку `Atelier` и запустите приложение.
 
 | Система | Архив | Запуск |
 | --- | --- | --- |
-| Windows 10/11 x64 | `Atelier-windows-…zip` | `Atelier.exe` |
+| Windows 10/11 x64 · .NET Framework 4.8 | `Atelier-windows-…zip` | `Atelier.exe` |
 | Steam Deck · режим рабочего стола | `Atelier-deck-…zip` | `Atelier.desktop` или `bash atelier.sh` |
 
 > [!NOTE]
-> Сборка для Steam Deck предварительная. Нужны Python 3.11 или новее, OpenSSL 3 и браузер. На самом устройстве сборка пока не проверена. Переключатель Windows / Steam Deck меняет вид интерфейса.
+> Сборка для Steam Deck предварительная. Нужны Python 3.11 или новее, OpenSSL 3 и браузер. На самом устройстве сборка пока не проверена. Версия для Windows использует собственное окно WPF. Заголовок, сворачивание, разворот и закрытие встроены в шапку.
 
 Если вы установили версию **1.0.0 для Windows**, один раз скачайте свежий выпуск вручную и распакуйте в новую папку. В версии 1.0.1 исправлена проверка подписи обновлений.
 
 ## Скриншоты
+
+### Галереи в Windows
+
+В каждой игре по четыре кадра. Нажмите на изображение, чтобы увеличить его. Стрелки переключают кадры, Esc возвращает в галерею.
+
+![Little Witch in the Woods — меню, настройки и два разговора](screenshots/witch.png)
+
+В галерее Touhou показаны русские иллюстрации внутриигровой справки из проекта перевода для Nintendo Switch.
+
+![Touhou — меню, настройки, сведения о треке и персонаж](screenshots/touhou.png)
 
 ### Библиотека в режиме Steam Deck
 
@@ -57,7 +67,7 @@
 
 ![Вкладка установки Little Witch in the Woods с кнопками установки и скачивания ZIP](screenshots/game.png)
 
-*Снимки сделаны в версии 1.0.1 на Windows. На двух последних показан режим Steam Deck.*
+*На двух последних снимках показан предварительный режим Steam Deck версии 1.0.1 на Windows. Снимки библиотеки и галерей выше сделаны в нативной версии Windows.*
 
 ---
 
