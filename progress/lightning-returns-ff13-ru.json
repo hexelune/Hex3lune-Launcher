@@ -6,6 +6,8 @@
   "stage": "Приостановлен",
   "release_date": null,
   "game_tested": null,
+  "steam_appid": 345350,
+  "header_sha256": "493120eedf5ad01068ae4bd55020fcc2fb0ce529f21c826f34614b83f772e464",
   "translated": 270,
   "proofread": 270,
   "scope": "fields"
