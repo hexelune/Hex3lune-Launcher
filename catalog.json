@@ -55,14 +55,14 @@
       "id": "granblue-fantasy",
       "title": "Granblue Fantasy: Relink + Endless Ragnarok",
       "version": "0.1-dev",
-      "status": "proofreading",
-      "stage": "Литературная вычитка",
+      "status": "paused",
+      "stage": "Приостановлен",
       "release_date": null,
       "game_tested": null,
       "total": 54927,
-      "translated": 4978,
-      "proofread": 4978,
-      "readback": 4978
+      "translated": 10121,
+      "proofread": 10121,
+      "readback": 10121
     },
     {
       "id": "zato-ru",
@@ -77,6 +77,67 @@
       "translated": 12430,
       "proofread": 12430,
       "readback": 12430
+    },
+    {
+      "id": "va11halla",
+      "title": "VA-11 Hall-A: Cyberpunk Bartender Action",
+      "version": "0.1-dev",
+      "status": "graphics",
+      "stage": "Адаптация графики",
+      "release_date": null,
+      "game_tested": null,
+      "scope": "scenario",
+      "translated": 17282,
+      "proofread": 17282,
+      "readback": 17282
+    },
+    {
+      "id": "ff7-rebirth",
+      "title": "FINAL FANTASY VII REBIRTH",
+      "version": null,
+      "status": "paused",
+      "stage": "Приостановлен",
+      "release_date": null,
+      "game_tested": null,
+      "translated": 443,
+      "proofread": 416,
+      "scope": "fields"
+    },
+    {
+      "id": "ff13-ru",
+      "title": "FINAL FANTASY XIII",
+      "version": "0.1-dev",
+      "status": "paused",
+      "stage": "Приостановлен",
+      "release_date": null,
+      "game_tested": null,
+      "translated": 5696,
+      "proofread": 5680,
+      "scope": "fields"
+    },
+    {
+      "id": "ff13-2-ru",
+      "title": "FINAL FANTASY XIII-2",
+      "version": "0.1-dev",
+      "status": "paused",
+      "stage": "Приостановлен",
+      "release_date": null,
+      "game_tested": null,
+      "translated": 272,
+      "proofread": 272,
+      "scope": "fields"
+    },
+    {
+      "id": "lightning-returns-ff13-ru",
+      "title": "LIGHTNING RETURNS: FINAL FANTASY XIII",
+      "version": "0.1-dev",
+      "status": "paused",
+      "stage": "Приостановлен",
+      "release_date": null,
+      "game_tested": null,
+      "translated": 270,
+      "proofread": 270,
+      "scope": "fields"
     }
   ]
 }

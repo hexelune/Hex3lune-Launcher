@@ -2,12 +2,12 @@
   "id": "granblue-fantasy",
   "title": "Granblue Fantasy: Relink + Endless Ragnarok",
   "version": "0.1-dev",
-  "status": "proofreading",
-  "stage": "Литературная вычитка",
+  "status": "paused",
+  "stage": "Приостановлен",
   "release_date": null,
   "game_tested": null,
   "total": 54927,
-  "translated": 4978,
-  "proofread": 4978,
-  "readback": 4978
+  "translated": 10121,
+  "proofread": 10121,
+  "readback": 10121
 }
